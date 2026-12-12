@@ -1,0 +1,24 @@
+#quote-form label{font-size:15px;line-height:1.5;display:block;margin-top:14px;font-weight:650}
+#quote-form [hidden]{display:none!important}
+#quote-form input,#quote-form textarea,#quote-form select{font:inherit;font-size:16px;font-weight:450;display:block;width:100%;color:var(--ink);background:var(--paper-2);border:1px solid var(--line);padding:12px;border-radius:8px;margin:4px 0 0}
+#quote-form button{width:100%}
+#quote-form #preview,#quote-form #response:not(:empty){margin-top:18px;background:var(--paper-2);padding:12px;border-left:3px solid var(--secondary-dark);font-size:14px}
+#verification{margin-top:16px}
+
+
+#quote-form #property-check input{display:inline-block;width:auto;margin-right:8px}
+#quote-form #response.error{border-color:#f0a774;color:#ffdaad}
+#quote-form .fine{font-size:14px;line-height:1.5}
+#quote-form button[type=submit]{margin-top:18px}
+.hc-guide{padding-block:clamp(30px,6vw,70px)}
+.hc-guide .split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:38px}
+.hc-guide .split img{width:100%;height:auto;aspect-ratio:1.45;object-fit:cover;border-radius:16px}
+.hc-guide .label{color:var(--secondary-dark);text-transform:uppercase;font-size:14px;letter-spacing:.08em}
+.hc-guide h1{font:500 clamp(40px,5.3vw,76px)/1.07 'Source Serif 4',Georgia,serif;margin:16px 0}
+.hc-guide .service-copy{max-width:800px;padding-top:20px}
+.hc-guide .service-copy h2{margin:30px 0 10px}
+.hc-guide .actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:22px 0}
+.hc-guide .actions .btn{color:#fff;background:var(--action)}
+@media(max-width:740px){.hc-guide .split{grid-template-columns:1fr;gap:12px}}
+.hc-guide .page-hero{background:none;padding:0}
+@media(max-width:640px){.roof-page header .nav{padding-inline:16px}}

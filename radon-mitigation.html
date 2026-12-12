@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+<style>html[data-switching] body{visibility:hidden;animation:hc-show 0s 2s forwards}@keyframes hc-show{to{visibility:visible}}</style>
+<script src="/assets/roof-test.js?v=1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#10161d" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -12,8 +14,8 @@
   <link rel="canonical" href="https://hackney-construction.com/radon-mitigation.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=20261005" />
+  <link data-design="A" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link data-design="A" rel="stylesheet" href="/assets/site.css?v=20261005" />
   <meta property="og:title" content="Radon Mitigation in South Central Iowa" />
   <meta property="og:description" content="Radon mitigation system help for Iowa homeowners with elevated radon levels or indoor-air concerns." />
   <meta property="og:type" content="website" />
@@ -25,11 +27,16 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When should a homeowner ask about radon mitigation?","acceptedAnswer":{"@type":"Answer","text":"The EPA recommends taking action when a radon test is at or above 4 pCi/L, and also says homeowners may consider reducing levels between 2 and 4 pCi/L."}},{"@type":"Question","name":"What areas does Hackney serve for radon mitigation?","acceptedAnswer":{"@type":"Answer","text":"Hackney serves homeowners across South Central Iowa, including Indianola, Chariton, Knoxville, Centerville, Osceola, Corydon, Albia, Norwalk, Carlisle, and nearby communities."}}]}
   </script>
-  <script defer src="/assets/analytics-config.js"></script>
-  <script defer src="/assets/tracking.js"></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hackney-construction.com/"},{"@type":"ListItem","position":2,"name":"Radon Mitigation","item":"https://hackney-construction.com/radon-mitigation.html"}]}
   </script>
+<link data-design="A" rel="stylesheet" href="/assets/roof-control.css?v=1">
+<link id="hc-theme" media="not all" rel="stylesheet" href="/assets/studio/site.css?v=1">
+<script defer src="/assets/analytics-config.js"></script>
+<script defer src="/assets/roof-tracking.js?v=1"></script>
+<script defer src="/assets/ui.js?v=hc1"></script>
+<script defer src="/assets/studio/intake.js?v=1"></script>
+<script defer src="/assets/studio/site.js?v=1"></script>
 </head>
 <body class="roof-page radon-page">
 <header>
@@ -188,6 +195,162 @@
 </footer>
 <div class="sticky-call" aria-label="Quick contact"><a class="call" href="tel:+16412038046">Call Now</a><a class="text-us" href="sms:+16412038046">Text a Photo</a>
   <a class="estimate" href="/#quote">Free Estimate</a></div>
-<script defer src="/assets/ui.js"></script>
+
+<template id="hc-redesign">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="symbols"><defs>
+<symbol id="i-arrow"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-chev"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-camera"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="i-phone"><path d="M4 3h4l2 5-2.5 2C9 13 11 15 14 16.5l2-2.5 5 2v4q0 2-3 1C10 20 4 14 3 6Q2.5 3 4 3Z"/></symbol>
+<symbol id="i-pin"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-shield"><path d="M12 2 3.5 5v6q0 7 8.5 11 8.5-4 8.5-11V5Z"/><path d="m8 11 3 3 5-5"/></symbol>
+<symbol id="i-flag"><path d="M3 22V3m0 1c7-4 11 3 18-1v12c-7 4-11-3-18 1m7-12v6H3m7-3c5 1 7 2 11 0m-11 3c5 1 7 2 11 0M3 13c7-4 11 3 18-1"/></symbol>
+<symbol id="i-calendar"><rect x="2" y="5" width="20" height="17" rx="3"/><path d="M7 2v6m10-6v6M2 11h20m-14 5 3 3 5-5"/></symbol>
+<symbol id="i-question"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 5 2l-2 2v1m0 3h.01"/></symbol>
+<symbol id="i-menu"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="i-close"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="i-check"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-text"><path d="M3 21V6q0-3 3-3h12q3 0 3 3v9q0 3-3 3H8Z"/><path d="M7 9h10m-10 4h6"/></symbol>
+<symbol id="i-sun"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+</defs></svg><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar"><a href="/" class="brand" aria-label="Hackney Roofing and Construction home"><svg viewBox="0 0 86 65" fill="currentColor" aria-hidden="true">
+<path fill="#c04222" d="M3 38 37 6l16 15 8-7 22 21H70l-9-9-2 2 10 10H56L37 19 16 38Z"/>
+<path d="M17 41 37 23l19 18v13H45V42H29v12H17Zm43 0h11v13H60ZM5 57H81v3H5Z"/>
+<path fill="#fffaee" d="M34 31h6v6h-6z"/></svg>
+<span>HACKNEY<small>ROOFING &amp; CONSTRUCTION</small></span></a>
+<nav aria-label="Main" id="nav">
+ <details class="services-menu"><summary>Services <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chev"/></svg></summary><div>
+ <a href="/roof-replacement.html">Roof replacement</a><a href="/roof-repair.html">Roof &amp; leak repair</a><a href="/storm-damage.html">Storm &amp; hail damage</a><a href="/metal-roofing.html">Metal roofing</a>
+ <a href="/fresh-roof.html">Fresh Roof rejuvenation</a><a href="/#exteriors">Siding &amp; gutters</a><a href="/radon-mitigation.html">Radon mitigation</a></div></details>
+ <a href="/#gallery">Our work</a><a href="/#process">How it works</a><a href="/#faq">FAQs</a>
+</nav>
+<a class="tel" href="tel:+16412038046"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-phone"/></svg> <span>(641) 203-8046</span></a>
+<a class="btn header-cta" href="/#quote">Free estimate <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+<button class="menu" type="button" aria-controls="nav" aria-label="Toggle menu" aria-expanded="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-menu"/></svg></button>
+</div></header>
+<main id="main"><div class="legacy area">
+  <section class="page-hero radon-hero">
+    <div class="container hero-layout">
+      <div class="hero-copy">
+        <span class="eyebrow">Radon mitigation service</span>
+        <h1>Radon mitigation for South Central Iowa homes.</h1>
+        <p>When a radon test shows elevated levels, Hackney Roofing & Construction helps homeowners plan and install a mitigation system with clean pipe routing, practical fan placement, and clear communication.</p>
+        <div class="cta">
+          <a class="btn btn-large" href="tel:+16412038046">Call (641) 203-8046</a>
+          <a class="btn btn-outline btn-large" href="/#quote">Ask About Radon Mitigation</a>
+        </div>
+      </div>
+      <div class="hero-proof" aria-label="Radon mitigation trust signals">
+        <div><b>Mitigation</b><span>system planning</span></div>
+        <div><b>Iowa</b><span>high radon risk state</span></div>
+        <div><b>Local</b><span>South Central Iowa crew</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-2 roof-system-grid">
+      <div>
+        <span class="eyebrow dark">Why radon matters here</span>
+        <h2>Iowa homeowners should take elevated radon seriously.</h2>
+        <p class="lead">Radon is an invisible gas that can build up inside homes. The CDC says the EPA recommends contacting a qualified professional for a radon reduction system when a home tests at or above 4 pCi/L. Iowa HHS identifies Iowa as a high-risk state for radon, which makes mitigation a real local home-safety topic.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://www.cdc.gov/radon/prevention/index.html" target="_blank" rel="noopener">CDC radon guidance</a>
+          <a class="btn btn-outline" href="https://hhs.iowa.gov/radiological-health/radon/radon-resources" target="_blank" rel="noopener">Iowa HHS radon resources</a>
+        </div>
+      </div>
+      <figure class="roof-showcase">
+        <img src="/images/gallery/radon-mitigation-clean-install.jpg" alt="Exterior radon mitigation piping and fan installed on a South Central Iowa home" width="675" height="900" loading="lazy">
+        <figcaption>
+          <b>Clean exterior routing</b>
+          Hackney focuses on practical system installation that fits the home.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-muted">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow dark">When to call</span>
+        <h2>Common reasons homeowners ask about mitigation.</h2>
+        <p class="lead">Most radon calls start with a number from a test kit, monitor, real estate inspection, or basement living-space concern.</p>
+      </div>
+      <div class="trust-grid roof-signals">
+        <div class="trust-item"><b>Elevated radon levels</b><span>A home monitor, inspection, or indoor-air concern points to a radon problem.</span></div>
+        <div class="trust-item"><b>Basement living space</b><span>Finished basements, bedrooms, offices, and playrooms make indoor air quality feel more urgent.</span></div>
+        <div class="trust-item"><b>Home sale prep</b><span>A seller or buyer wants a mitigation plan before closing or after an inspection.</span></div>
+        <div class="trust-item"><b>Old or noisy system</b><span>An existing fan, pipe route, or exterior termination needs a practical look.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section roof-system">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow dark">Mitigation scope</span>
+        <h2>What a radon mitigation conversation covers.</h2>
+        <p class="lead">The goal is simple: create a system that helps pull radon from below the home and vent it safely outside, with workmanship that fits the house.</p>
+      </div>
+      <div class="service-list">
+        <article><h3>Sub-slab depressurization</h3><p>Many mitigation systems use a suction point below the slab with PVC piping routed to move soil gas outside.</p></article>
+        <article><h3>Fan and vent routing</h3><p>System planning includes fan location, exterior pipe path, termination height, and a clean visible finish.</p></article>
+        <article><h3>Sealing obvious openings</h3><p>Cracks, sump areas, and slab penetrations may need attention so the mitigation system can work more effectively.</p></article>
+        <article><h3>Follow-up verification</h3><p>After mitigation, homeowners should confirm the system is reducing radon and keep checking levels over time.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-muted">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow dark">Local radon service area</span>
+        <h2>Radon mitigation across South Central Iowa.</h2>
+        <p>Hackney serves homeowners looking for radon mitigation near Indianola, Chariton, Knoxville, Centerville, Osceola, Corydon, Albia, Norwalk, Carlisle, and nearby Iowa communities.</p>
+      </div>
+      <div class="town-links"><a href="/#quote">Ask about radon mitigation in your town</a></div>
+    </div>
+  </section>
+
+  <section class="conversion-band roof-conversion">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Free estimate</span>
+        <h2>Have a radon result and need a mitigation plan?</h2>
+        <p>Call Hackney for a straightforward conversation about the home, the radon concern, and what a mitigation system may require.</p>
+      </div>
+      <div class="cta">
+        <a class="btn btn-large" href="tel:+16412038046">Call Now</a>
+        <a class="btn btn-outline btn-large" href="/#quote">Request Estimate</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow dark">Radon FAQs</span>
+        <h2>Quick answers for homeowners.</h2>
+      </div>
+      <div class="service-list">
+        <article><h3>What does a mitigation system do?</h3><p>A radon mitigation system helps pull radon from below the home and vent it outside before it builds up indoors.</p></article>
+        <article><h3>What radon number usually triggers action?</h3><p>The EPA action level is 4 pCi/L. The EPA also says homeowners may consider reducing levels between 2 and 4 pCi/L.</p></article>
+        <article><h3>Does mitigation need upkeep?</h3><p>A mitigation system should be checked over time so the fan, venting, and visible components continue doing their job.</p></article>
+        <article><h3>Can I ask during a roof or gutter visit?</h3><p>Yes. If Hackney is already looking at the exterior, you can also ask whether radon mitigation is something to schedule separately.</p></article>
+      </div>
+    </div>
+  </section>
+</div></main><footer><div class="wrap">
+<div class="foot-top"><a href="/" class="brand" aria-label="Hackney Roofing and Construction home"><svg viewBox="0 0 86 65" fill="currentColor" aria-hidden="true">
+<path fill="#c04222" d="M3 38 37 6l16 15 8-7 22 21H70l-9-9-2 2 10 10H56L37 19 16 38Z"/>
+<path d="M17 41 37 23l19 18v13H45V42H29v12H17Zm43 0h11v13H60ZM5 57H81v3H5Z"/>
+<path fill="#fffaee" d="M34 31h6v6h-6z"/></svg>
+<span>HACKNEY<small>ROOFING &amp; CONSTRUCTION</small></span></a><a href="tel:+16412038046"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-phone"/></svg> (641) 203-8046</a>
+<a href="/blog.html">Homeowner guides</a><a href="https://www.facebook.com/p/Hackney-Construction-61559825340943/">Facebook</a><a href="https://maps.app.goo.gl/akVs1XarkQJrEGUk7">Google reviews</a></div>
+<div class="towns"><b>Serving South Central Iowa</b> <a href="/service-areas/indianola-ia-roof-replacement.html">Indianola</a> <a href="/service-areas/chariton-ia-roof-replacement.html">Chariton</a> <a href="/service-areas/knoxville-ia-roof-replacement.html">Knoxville</a> <a href="/service-areas/centerville-ia-roof-replacement.html">Centerville</a> <a href="/service-areas/osceola-ia-roof-replacement.html">Osceola</a> <a href="/service-areas/corydon-ia-roof-replacement.html">Corydon</a> <a href="/service-areas/albia-ia-roof-replacement.html">Albia</a> <a href="/service-areas/norwalk-ia-roof-replacement.html">Norwalk</a> <a href="/service-areas/carlisle-ia-roof-replacement.html">Carlisle</a></div>
+<p>© 2026 Hackney Roofing &amp; Construction &nbsp; · &nbsp; Allerton, Iowa &nbsp; · &nbsp; Iowa contractor #C136541</p>
+</div></footer><div class="sticky-call"><a href="tel:+16412038046"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-phone"/></svg> Call</a><a href="sms:+16412038046"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-text"/></svg> Text</a><a href="/#quote">Free estimate <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a></div>
+</template>
+<script>if(window.hcRoof) window.hcRoof.mount();</script>
 </body>
 </html>

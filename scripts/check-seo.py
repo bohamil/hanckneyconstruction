@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, unquote
 import json
+import re
 import sys
 import xml.etree.ElementTree as ET
 
@@ -45,12 +46,21 @@ class Page(HTMLParser):
                 self.ld.append(json.loads(self.buffer))
             self.active = None
 
+design = sys.argv[2] if len(sys.argv)>2 else 'A'
+assert design in ('A','B')
 pages = {}
 for file in sorted(ROOT.rglob('*.html')):
     if '.git' in file.parts:
         continue
     try:
-        pages[file] = Page(file.read_text())
+        source = file.read_text()
+        template = re.search(r'<template id="hc-redesign">(.*?)</template>',source,re.S)
+        if template:
+            if design == 'B':
+                source = source.split('</head>')[0] + '</head><body>' + template[1] + '</body></html>'
+            else:
+                source = source[:template.start()] + source[template.end():]
+        pages[file] = Page(source)
     except (ValueError, UnicodeError) as exc:
         errors.append(f'{file.relative_to(ROOT)}: invalid HTML/JSON-LD: {exc}')
 

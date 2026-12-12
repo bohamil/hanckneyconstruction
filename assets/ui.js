@@ -1,5 +1,6 @@
 // Hackney UI enhancements: mobile nav, scroll reveal, gallery swipe
 (function(){
+  if (document.documentElement.dataset.design === "B") return;
   // Mobile nav toggle
   document.querySelectorAll('.nav-toggle').forEach(function(btn){
     btn.addEventListener('click', function(){
